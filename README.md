@@ -1,0 +1,2 @@
+# Optimized-vs.-Equal-Weighting-Under-Estimation-Error-MATH-UN2015-Group-17-
+When estimating risk from limited data, does mathematical optimization beat splitting money equally across assets? We show that equal weighting wins whenever small samples or high correlations push the covariance matrix toward singularity, inflating its condition number and turning estimation noise into extreme, risky positions.
